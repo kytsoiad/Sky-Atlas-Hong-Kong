@@ -1,0 +1,25 @@
+{
+  "name": "Sky Atlas Hong Kong",
+  "short_name": "Sky Atlas",
+  "description": "Hong Kong Observatory weather app with live forecasts, warnings, district temperatures, and installable PWA support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9f2f7",
+  "theme_color": "#182739",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./hko-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./hko-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
